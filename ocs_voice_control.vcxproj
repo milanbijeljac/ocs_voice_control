@@ -22,6 +22,7 @@
     <ClCompile Include="src\app\app.cpp" />
     <ClCompile Include="src\audio\audio_buffer.cpp" />
     <ClCompile Include="src\audio\audio_capture.cpp" />
+    <ClCompile Include="src\audio\audio_devices.cpp" />
     <ClCompile Include="src\audio\port_audio_guard.cpp" />
     <ClCompile Include="src\main.cpp" />
   </ItemGroup>
@@ -29,6 +30,7 @@
     <ClInclude Include="src\app\app.h" />
     <ClInclude Include="src\audio\audio_buffer.h" />
     <ClInclude Include="src\audio\audio_capture.h" />
+    <ClInclude Include="src\audio\audio_devices.h" />
     <ClInclude Include="src\audio\port_audio_guard.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
