@@ -2,7 +2,7 @@
 #include "portaudio.h"
 #include <stdexcept>
 
-ocs::PortAudioGuard::PortAudioGuard()
+ocs::audio::PortAudioGuard::PortAudioGuard()
 {
 	PaError pa_error = Pa_Initialize();
 
@@ -14,7 +14,7 @@ ocs::PortAudioGuard::PortAudioGuard()
 	}
 }
 
-ocs::PortAudioGuard::~PortAudioGuard()
+ocs::audio::PortAudioGuard::~PortAudioGuard()
 {
 	/* Return value not used: a destructor has nowhere to report it, and this
 	class must not decide how errors are displayed. */
