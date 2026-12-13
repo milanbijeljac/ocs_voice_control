@@ -9,7 +9,7 @@ int main()
     
 	try
 	{
-		App app;
+		ocs::App app;
 		const std::vector<ocs::audio::input_device> input_devices =
 			ocs::audio::get_input_devices();
 

@@ -1,11 +1,14 @@
 #include "app.h"
 
-
-void App::run()
+namespace ocs
 {
-	
-	while (1)
+	void App::run()
 	{
-		
+
+		while (1)
+		{
+
+		}
 	}
 }
+
