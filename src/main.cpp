@@ -6,7 +6,6 @@
 
 int main()
 {
-    
 	try
 	{
 		ocs::App app;
