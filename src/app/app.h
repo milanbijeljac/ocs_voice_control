@@ -15,17 +15,16 @@ namespace ocs
 		/* Declared after the guard, so it is destroyed before it: the stream has to be
 		   closed while PortAudio is still initialized. */
 		ocs::audio::AudioCapture m_capture;
-	public:
-
-		void run();
 
 	public:
-		App() = default;
-		~App() = default;
+		/* Defined in app.cpp: the device is chosen in the member-initializer list, which
+		   runs in declaration order - so PortAudio is already initialized by the guard
+		   above when the lookup happens. */
+		App();
 
 		App(const App& other) = delete;
 		App& operator=(const App& other) = delete;
 
+		void run();
 	};
 }
-
