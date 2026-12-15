@@ -24,7 +24,7 @@ namespace ocs
 
         public:
 
-            AudioCapture();
+            explicit AudioCapture(PaDeviceIndex device_index);
             ~AudioCapture();
             static int pa_capture(const void* inputBuffer, void* outputBuffer,
                 unsigned long framesPerBuffer,

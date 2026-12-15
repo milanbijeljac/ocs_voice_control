@@ -15,19 +15,12 @@ namespace ocs
             constexpr unsigned long frames_per_buffer = 512;
         }
 
-        AudioCapture::AudioCapture()
+        AudioCapture::AudioCapture(PaDeviceIndex device_index)
         {
-            const PaDeviceIndex device_index = Pa_GetDefaultInputDevice();
-            if (device_index == paNoDevice)
-            {
-                /* paNoDevice is not a PaError, so Pa_GetErrorText has nothing useful to say. */
-                throw std::runtime_error("No default input device available");
-            }
-
             const PaDeviceInfo* device_info = Pa_GetDeviceInfo(device_index);
             if (device_info == nullptr)
             {
-                throw std::runtime_error("No device information for the default input device");
+                throw std::runtime_error("No device information for the requested input device");
             }
 
             /* Value-initialized: a field left unset would be stack garbage that
